@@ -1,0 +1,21 @@
+PLATAFORMA LIMPA — pronta para publicar
+
+O arquivo index.html desta pasta é a plataforma JOPH. sem os dados internos:
+orçamentos, finanças, calendário, CRM, trabalhos, contas e vídeos foram esvaziados.
+Cores, textos, listas, ícones, regras e preferências foram mantidos — a aparência
+continua a mesma que você configurou.
+
+COMO PUBLICAR
+
+1. Envie a pasta "publicar" inteira (index.html e a pasta "clientes") para o
+   serviço escolhido (Netlify Drop ou GitHub Pages).
+2. O endereço da plataforma será o endereço do site, por exemplo:
+   https://seu-site.netlify.app/
+3. O endereço de cada cliente fica na pasta "clientes", como explicado no
+   LEIA-ME de lá.
+
+O arquivo original com todos os seus dados continua intacto em:
+/Users/josecosta/Documents/Projeto Padrão/joph-gestao.html
+
+Use esse original para trabalhar no dia a dia. O index.html desta pasta é só
+a cópia pública, sem informações de clientes.
