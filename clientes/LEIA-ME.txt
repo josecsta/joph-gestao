@@ -1,0 +1,24 @@
+PÁGINAS DOS CLIENTES
+
+Aqui ficam só as páginas que você vai enviar para cada cliente.
+
+COMO CRIAR
+
+1. Abra a plataforma no seu navegador (o arquivo joph-gestao.html original).
+2. Vá em Entregas e selecione o evento do cliente.
+3. Clique em "Baixar página do cliente".
+4. Coloque o arquivo baixado (por exemplo, evento-Casamento-Ana.html) dentro
+   desta pasta "clientes".
+5. Envie a pasta "publicar" inteira para a hospedagem. Daí em diante, para
+   atualizar, basta enviar de novo o arquivo do evento.
+
+LINK DO CLIENTE
+
+https://ENDERECO-DO-SEU-SITE/clientes/evento-NOME.html
+
+Cada evento tem o seu arquivo e o seu link. A cliente vê apenas os vídeos e
+as fotos daquele evento, em qualquer celular, sem precisar entrar na plataforma.
+
+Se preferir, o botão "Copiar link do evento" também gera um endereço com os
+dados dentro; funciona bem para eventos só com vídeos. Com fotos, use sempre
+a página baixada — fotos deixam o link grande demais.
